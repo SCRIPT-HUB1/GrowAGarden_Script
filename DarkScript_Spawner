@@ -1,0 +1,20 @@
+loadstring(game:HttpGet("https://pastefy.app/9a5TMqt3/raw"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Script-Orange-Hub/dark/refs/heads/main/darkzz"))()
+
+local StarterGui = game:GetService("StarterGui")
+
+-- First notification
+StarterGui:SetCore("SendNotification", {
+    Title = "YT: Orange Scripts 📺",
+    Text = "Come back to my channel and comment 'Works' if it works!!",
+    Duration = 6
+})
+
+wait(6.5)
+
+-- Second notification
+StarterGui:SetCore("SendNotification", {
+    Title = "Let Me Know!",
+    Text = "That helps me & lets me know if there's any issue. 💬",
+    Duration = 6
+})
